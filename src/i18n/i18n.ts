@@ -10,6 +10,7 @@ import fi from './translations/fi.json';
 import fr from './translations/fr.json';
 import gu from './translations/gu.json';
 import hi from './translations/hi.json';
+import hu from './translations/hu.json';
 import id from './translations/id.json';
 import mai from './translations/mai.json';
 import mr from './translations/mr.json';
@@ -58,6 +59,9 @@ i18next
       },
       hi: {
         translation: hi,
+      },
+      hu: {
+        translation: hu,
       },
       id: {
         translation: id,
